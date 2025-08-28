@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "818622038646",
+    "project_id": "taxia1",
+    "storage_bucket": "taxia1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:818622038646:android:62d12ec0f74b551c659557",
+        "android_client_info": {
+          "package_name": "com.aplicaciones.taxia1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "818622038646-jemn154g2h695j54pbgg62vt5s9bo3o4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqUhLlpdWYTCEgsmmByvGWJ8jgHLYxBa8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "818622038646-jemn154g2h695j54pbgg62vt5s9bo3o4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,70 @@
+# ───────────────────────── 1. METADATOS DEL PAQUETE ─────────────────────────
+name: my_app
+description: "A new Flutter project."
+publish_to: 'none' # Evita subirlo por error a pub.dev
+
+# ───────────────────────── 2. VERSIÓN DE LA APP ─────────────────────────────
+version: 1.0.0+1            # formato: major.minor.patch+build
+
+# ───────────────────────── 3. ENTORNO DE DART ───────────────────────────────
+environment:
+  sdk: ^3.8.1               # versión mínima de Dart/Flutter que soportas
+
+
+# ───────────────────────── 4. DEPENDENCIAS DE RUNTIME ───────────────────────
+dependencies:
+  # 4.1 Núcleo de Flutter
+  flutter:
+    sdk: flutter
+
+  # 4.2 Localización de widgets (Material, Cupertino…)
+  flutter_localizations:
+    sdk: flutter
+
+  # 4.3 ─── TUS PAQUETES (puedes añadir o quitar) ───
+  shared_preferences: ^2.5.3        # almacenamiento local simple
+  path_provider: ^2.1.5             # rutas de carpetas del dispositivo
+  country_code_picker: ^3.3.0       # selector de prefijo telefónico
+
+  # 4.4 Firebase (autenticación y base de datos)
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.6.1
+  cloud_firestore: ^5.6.12
+  google_sign_in: ^5.4.0            # login con Google
+
+  # 4.5 UI y mapas
+  google_fonts: ^6.2.1              # tipografías de Google
+  mapbox_maps_flutter: ^2.10.0       # mapas Mapbox
+  geolocator: ^14.0.2               # GPS / coordenadas
+  image_picker: ^1.1.2              # seleccionar imágenes del dispositivo
+
+  # 4.6 Utilidades varias
+  intl: ^0.20.2                     # formateo de fechas/números
+  flutter_dotenv: ^5.2.1            # variables de entorno (.env)
+  flutter_modular: ^6.4.1           # inyección de dependencias / rutas
+  cupertino_icons: ^1.0.8           # iconos iOS style
+  firebase_storage: ^12.4.10
+
+# ───────────────────────── 5. DEPENDENCIAS DE DESARROLLO ────────────────────
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0             # reglas de estilo y estática
+
+# ───────────────────────── 6. CONFIGURACIÓN DE FLUTTER ──────────────────────
+flutter:
+  uses-material-design: true        # incluye Material Icons
+
+  assets:                           # recursos que viajan en el APK/IPA
+    - assets/images/onboarding_bg.jpg
+    - assets/icon/google_logo.png
+    - assets/icon/facebook.png
+    - assets/icon/app_icon.png
+    - assets/icon/whatsapp.png
+    - .env
+
+# ───────────────────────── 7. FLUTTER LAUNCHER ICONS ────────────────────────
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"

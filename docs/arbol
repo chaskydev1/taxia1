@@ -1,0 +1,80 @@
+lib/
+├── main.dart
+├── app_module.dart
+├── app_widget.dart
+├── firebase_options.dart
+├── core/
+│   ├── config/
+│   │   └── app_config.dart
+│   ├── error/
+│   ├── repositories/
+│   │   
+│   ├── services/
+│   │   └── firebase_initializer.dart
+│   │   └── auth_service.dart
+│   │   └── phone_auth_service.dart
+│   ├── theme/
+│   │   ├── input_styles.dart
+│   │   ├── app_colors.dart
+│   │   ├── app_bar_styles.dart
+│   │   ├── app_theme.dart
+│   │   ├── button_styles.dart
+│   │   └── styles_generico.dart
+│   ├── utils/
+│   │   ├── cuenta_regresiva_utils.dart
+│   │   ├── tecla_number_retraso.dart
+│   │   └── teclado_numerico_utils.dart
+│   └── widgets/
+│       ├── inputs.dart
+│       ├── custom_app_bars.dart
+│       ├── teclado_numerico.dart
+│       └── cursor_input.dart
+├── data/
+│   └── firebase/
+│       ├── firebase_auth_service.dart
+│       ├── FB_phone_auth_service.dart
+│       └── cambiarProyecto.txt
+├── features/
+│   ├── auth/
+│   │   ├── auth_google/
+│   │   │   ├── google_login_page.dart
+│   │   │   ├── widgets/
+│   │   │   │   └── img_avatar.dart
+│   │   ├── auth_phone/
+│   │   │   ├── phone_login_page.dart
+│   │   │   ├── widgets/
+│   │   │   │   ├── input_section.dart
+│   │   │   │   └── phone_title_section.dart
+│   │   ├── auth_facebook/
+│   │   │   └── facebook_login_page.dart
+│   │   ├── config/
+│   │   │   └── country_config.dart
+│   │   ├── verify_code/
+│   │   │   ├── verify_code_page.dart
+│   │   │   ├── validators/
+│   │   │   │   └── verify_code_validator.dart
+│   │   │   ├── widgets/
+│   │   │   │   ├── code_input_section.dart
+│   │   │   │   ├── open_whatsapp_button.dart
+│   │   │   │   ├── time_text.dart
+│   │   │   │   └── title_section.dart
+│   │   ├── widgets/
+│   │   │   ├── buttons_section.dart
+│   │   │   ├── send_code_button_reusable.dart
+│   │   │   ├── phone_input_reusable.dart
+│   │   │   ├── terminos_section.dart
+│   │   │   ├── title_section.dart
+│   │   │   ├── image_section.dart
+│   │   │   ├── logo_section.dart
+│   │   │   ├── modal_code/
+│   │   │   │   └── code_delibery_modal.dart
+│   │   └── login_page.dart
+│   ├── home/
+│   │   ├── home_page.dart
+│   │   ├── data/
+│   │   ├── domain/
+│   │   └── presentation/
+│   ├── onboarding/
+│   │   └── onboarding_page.dart
+│   └── startup_page/
+│       └── startup_page.dart
